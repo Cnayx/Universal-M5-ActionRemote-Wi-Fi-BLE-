@@ -1,0 +1,95 @@
+# ===================================================================
+#  ActionCam Remote — Git ignore (PlatformIO / ESP32 / VS Code / Cursor)
+#  Goal: never commit machine paths, build artifacts, or local secrets.
+# ===================================================================
+
+# ----- Secrets (keep local; never push) -----
+.env
+.env.*
+!.env.example
+secrets.h
+secrets.hpp
+include/AppConfig.local.h
+**/credentials.*
+**/*secret*
+**/*credential*
+
+# ----- PlatformIO build + downloaded libraries -----
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+compile_commands.json
+compiledb.json
+
+# ----- Firmware / debug artifacts -----
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.o
+*.a
+*.d
+*.pyc
+__pycache__/
+*.pyo
+
+# ----- VS Code / Cursor (absolute paths, IntelliSense DB, debug) -----
+.vscode/
+.history/
+.cursor/
+*.code-workspace
+.cursorrules
+
+# ----- clangd / C++ language servers -----
+.cache/
+.clangd/
+compile_flags.txt
+
+# ----- CMake / miscellaneous IDEs -----
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+.idea/
+*.iml
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ----- OS / OneDrive junk -----
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ----- Logs, temp, backups -----
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+*.orig
+core
+core.*
+
+# ----- Python tooling (icon generator, etc.) -----
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# ----- Coverage / sanitizer -----
+*.gcda
+*.gcno
+*.gcov
+coverage/
