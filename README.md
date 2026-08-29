@@ -54,7 +54,7 @@
 
 | Brand | Protocol | Status | Notes |
 | :--- | :---: | :---: | :--- |
-| **GoPro** (Hero 9+) | BLE / Wi-Fi | 🟢 Active | Full CQ_COMMAND support |
+| **GoPro** (Hero 5+) | BLE / Wi-Fi | 🟢 Active | Full CQ_COMMAND support |
 | **Insta360** | BLE | 🟢 Active | Custom UUID integrations |
 | **DJI** (Osmo Action) | Wi-Fi (HTTP) | 🟢 Active | Requires AP connection |
 | **SJCAM** | Wi-Fi (HTTP) | 🟢 Active | Requires AP connection |
